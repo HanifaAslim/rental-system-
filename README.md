@@ -372,7 +372,7 @@ Booking Completed
 
 **DriveEase - Vehicle Rental Management System**
 
-Laravel Semester Project
+Laravel  Project
 
 Developed using Laravel, PHP, MySQL, Blade, HTML, CSS, and JavaScript.
 
